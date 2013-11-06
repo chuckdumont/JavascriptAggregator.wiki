@@ -17,7 +17,7 @@ The Aggregator may be extended using the [com.ibm.jaggr.service.resourcefactory]
 
 ## Variable property substitution
 
-Strings of the form ${<i>propertyName</i>} may appear anywhere within the config JavaScript and will be replaced with the value of the named property.  The value is obtained by calling BundleContext.getPropery() using the BundleContext of the contributing bundle, or if the named property is not defined there, then by calling any registered OSGi services that support the [com.ibm.jaggr.service.IVariableResolver](http://openntf.github.com/JavascriptAggregator/doc/index.html?com/ibm/jaggr/service/IVariableResolver.html) interface.  Variable property substitution is performed before script evaluation.  If a value cannot be found for a named property, then the string is left un-modified.
+Strings of the form ${<i>propertyName</i>} may appear anywhere within the config JavaScript and will be replaced with the value of the named property.  The value is obtained by calling BundleContext.getPropery() using the BundleContext of the contributing bundle, or if the named property is not defined there, then by calling any registered OSGi services that support the [com.ibm.jaggr.service.IVariableResolver](http://openntf.github.io/JavascriptAggregator/jaggr-service/apidocs/index.html?com/ibm/jaggr/service/IVariableResolver.html) interface.  Variable property substitution is performed before script evaluation.  If a value cannot be found for a named property, then the string is left un-modified.
 
 ## <a id="scopedvars"></a>Scoped variables
 
