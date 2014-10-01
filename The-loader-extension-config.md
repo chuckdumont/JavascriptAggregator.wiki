@@ -116,7 +116,7 @@ define("js/moduleA", ["dojo/connect", "dojo/query"], function(connect, query) {
 			<td>
 				<strong>hasBranching</strong></td>
 			<td>
-					If boolean true or "true" or "1", then the aggregator will perform <a href="./Require-list-expansion#has-plugin-branching-in-require-list-expansion">has! loader plugin branching in require list expansion</a>.  The default value for this config property is true, so it doesn't need to be specified unless you want to disable the feature.
+					<i>New in 1.2.1.</i>  If boolean true or "true" or "1", then the aggregator will perform <a href="./Require-list-expansion#has-plugin-branching-in-require-list-expansion">has! loader plugin branching in require list expansion</a>.  The default value for this config property is true, so it doesn't need to be specified unless you want to disable the feature.
 			</td>
 		</tr>
 	</tbody>
